@@ -1,0 +1,45 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+<meta charset="UTF-8">
+<title>Imobiliária Paulineli</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<header>
+  <h1 onclick="irHome()">Imobiliária Paulineli</h1>
+</header>
+
+<section id="home">
+  <button onclick="irCadastro()">Cadastrar</button>
+  <button onclick="irLista()">Ver Imóveis</button>
+</section>
+
+<section id="cadastro" class="hidden">
+  <button onclick="voltar()">⬅ Voltar</button>
+
+  <h2>Pessoa</h2>
+  <input id="cpfPessoa" placeholder="CPF">
+  <input id="nomePessoa" placeholder="Nome">
+  <input id="telefonePessoa" placeholder="Telefone">
+  <input id="emailPessoa" placeholder="Email">
+  <button onclick="cadastrarPessoa()">Salvar Pessoa</button>
+
+  <h2>Imóvel</h2>
+  <input id="titulo" placeholder="Título">
+  <input id="tipo" placeholder="Tipo">
+  <input id="valor" type="number" step="0.01" placeholder="Valor">
+  <input id="cpf" placeholder="CPF do dono">
+  <input id="imagem" placeholder="URL da imagem">
+  <button onclick="cadastrarImovel()">Salvar Imóvel</button>
+</section>
+
+<section id="lista" class="hidden">
+  <button onclick="voltar()">⬅ Voltar</button>
+  <div id="cards"></div>
+</section>
+
+<script src="script.js"></script>
+</body>
+</html>
